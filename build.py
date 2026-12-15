@@ -69,20 +69,36 @@ def page(fname, title, desc, body, extra_head=""):
         f.write(html)
 
 
+def image_size(path):
+    """Width and height of a PNG or JPEG, read from the file header. No extra libraries needed."""
+    import struct
+    with open(path, "rb") as f:
+        data = f.read(64 * 1024)
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return struct.unpack(">II", data[16:24])
+    i = 2
+    while i < len(data):
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xC0, 0xC1, 0xC2):
+            h, w = struct.unpack(">HH", data[i + 5:i + 9])
+            return w, h
+        i += 2 + struct.unpack(">H", data[i + 2:i + 4])[0]
+    raise ValueError("Cannot read image size: " + path)
+
+
 def add_img_sizes(html):
     """Adds width and height to raster images that lack them, so pages do not jump while loading."""
     import re
-    try:
-        from PIL import Image
-    except ImportError:
-        return html
-    here = os.path.dirname(__file__) or "."
+    here = os.path.dirname(os.path.abspath(__file__))
     def fix(m):
         tag = m.group(0)
         if " width=" in tag or not re.search(r'src="(assets/img/[^"]+\.(?:jpg|png))"', tag):
             return tag
         src = re.search(r'src="([^"]+)"', tag).group(1)
-        w, h = Image.open(os.path.join(here, src)).size
+        w, h = image_size(os.path.join(here, src))
         return tag[:-1] + f' width="{w}" height="{h}">'
     return re.sub(r"<img [^>]*>", fix, html)
 

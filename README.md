@@ -13,9 +13,9 @@ Static website, 5 pages, no database, no monthly software. Built 16 Dec 2026.
 Double-click index.html. It opens in your browser. Or see the test address below. Fonts load from Google when online.
 
 ## How to change text or prices
-Ask Claude (in the Sun Wei project or Claude Code) to edit build.py, then run:
+Open this folder in Claude Code. It reads CLAUDE.md automatically. Ask for the change; it edits build.py, runs
     python build.py
-build.py writes all the .html files. Editing an .html file by hand also works, but build.py will overwrite it next time.
+checks the pages, then pushes when you say go. build.py needs only Python 3 (no extra packages) and rewrites every .html file, so never edit .html files by hand.
 
 ## Images
 assets/img holds every image. Keep the same file name when you replace a photo.
