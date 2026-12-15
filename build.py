@@ -5,6 +5,8 @@ from urllib.parse import quote
 SITE = "https://www.sunweico.com"
 WA = "https://wa.me/6737226858"
 def wa(msg): return f"{WA}?text={quote(msg)}"
+IG = "https://www.instagram.com/sodambrunei/"
+IG_LINK = f'<a href="{IG}" target="_blank" rel="noopener">@sodambrunei on Instagram</a>'
 
 NAV = [("dry-ice.html", "Dry Ice"), ("sodam.html", "SodaM"), ("dry-ice.html#safety", "Safety"),
        ("about.html", "About"), ("contact.html", "Contact")]
@@ -56,7 +58,7 @@ def page(fname, title, desc, body, extra_head=""):
 <div class="wrap">
 <div class="stack"><img src="assets/img/logo-white.svg" alt="Sun Wei" width="220" height="44"><p>Dry ice for business. SodaM soda water makers for homes and cafés.</p></div>
 <div class="stack"><b style="color:#fff">Office</b><p>3rd Floor, Unit 8, Telanai Point, Spg 590, Jalan Tutong, BF1920, Bandar Seri Begawan, Brunei Darussalam</p></div>
-<div class="stack"><b style="color:#fff">Contact</b><p><a href="{WA}">WhatsApp +673 722 6858</a><br><a href="tel:+6737226858">Call +673 722 6858</a><br><a href="mailto:sales@sunweico.com">sales@sunweico.com</a></p></div>
+<div class="stack"><b style="color:#fff">Contact</b><p><a href="{WA}">WhatsApp +673 722 6858</a><br><a href="tel:+6737226858">Call +673 722 6858</a><br><a href="mailto:sales@sunweico.com">sales@sunweico.com</a><br><a href="{IG}" target="_blank" rel="noopener">SodaM on Instagram</a></p></div>
 <p class="legal">© 2026 Sun Wei Trading Sdn Bhd (RC/00009627). SodaM is a Sun Wei product.</p>
 </div>
 </footer>
@@ -268,7 +270,7 @@ page("sodam.html", "SodaM Soda Water Maker Brunei | From BND 175 | Sun Wei",
 <h1>Fresh sparkling water at home. No electricity.</h1>
 <p class="lead" style="color:var(--sodam-grey)">Press the button and plain water turns sparkling in seconds. Mix in calamansi, lime or your own syrup. No plastic bottles to carry home.</p>
 <div class="btns"><a class="btn btn-primary" href="#models">See the models</a><a class="btn btn-outline" style="color:var(--green-deep)" href="{wa('Hello Sun Wei, I am interested in SodaM.')}">WhatsApp +673 722 6858</a></div>
-<p class="muted" style="font-size:14px">A Sun Wei product</p></div>
+<p class="muted" style="font-size:14px">A Sun Wei product · Follow {IG_LINK}</p></div>
 <div style="max-width:460px"><img src="assets/img/sodam-hero.jpg" alt="SodaM KT-160 soda water maker on a marble table" width="1200" height="1600" style="border-radius:18px;aspect-ratio:3/4;object-fit:cover"></div>
 </div>
 </section>
@@ -305,7 +307,7 @@ page("sodam.html", "SodaM Soda Water Maker Brunei | From BND 175 | Sun Wei",
 </section>
 <section class="section green">
 <div class="wrap split"><div class="stack"><h2>Order or refill on WhatsApp</h2><p style="color:#E3F2E7;font-size:18px">Tell us the model or refill you need. All models are also available at Wisegeneration, Kiulap.</p></div>
-<div class="btns" style="justify-content:flex-end"><a class="btn btn-light" href="{wa('Hello Sun Wei, I am interested in SodaM.')}">WhatsApp +673 722 6858</a></div></div>
+<div class="btns" style="justify-content:flex-end"><a class="btn btn-light" href="{wa('Hello Sun Wei, I am interested in SodaM.')}">WhatsApp +673 722 6858</a><a class="btn btn-outline" href="{IG}" target="_blank" rel="noopener">See SodaM on Instagram</a></div></div>
 </section>
 """)
 
@@ -347,7 +349,7 @@ page("contact.html", "Contact Sun Wei | WhatsApp +673 722 6858",
 </div></section>
 <section class="section tint"><div class="wrap grid">
 <div class="stack"><h2 style="font-size:30px">Dry ice delivery</h2><p class="muted">Order by 5 pm the day before. Delivered the next day, to all four districts.</p><p class="muted">Free in the Bandar Seri Begawan area. Tutong, Temburong and Kuala Belait / Seria: BND 10.</p><a href="dry-ice.html" style="font-weight:600">Dry ice details →</a></div>
-<div class="stack"><h2 style="font-size:30px">See SodaM in store</h2><p class="muted">All three SodaM models are on sale at Wisegeneration, Kiulap. Gas refills by WhatsApp.</p><a href="sodam.html" style="font-weight:600">SodaM models and prices →</a></div>
+<div class="stack"><h2 style="font-size:30px">See SodaM in store</h2><p class="muted">All three SodaM models are on sale at Wisegeneration, Kiulap. Gas refills by WhatsApp.</p><a href="sodam.html" style="font-weight:600">SodaM models and prices →</a><a href="{IG}" target="_blank" rel="noopener" style="font-weight:600">SodaM on Instagram: @sodambrunei →</a></div>
 </div></section>
 """)
 
