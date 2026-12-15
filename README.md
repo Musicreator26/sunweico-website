@@ -10,7 +10,7 @@ Static website, 5 pages, no database, no monthly software. Built 16 Dec 2026.
 - 404.html, robots.txt, sitemap.xml
 
 ## How to preview on your PC
-Double-click index.html. It opens in your browser. Fonts load from Google when online.
+Double-click index.html. It opens in your browser. Or see the test address below. Fonts load from Google when online.
 
 ## How to change text or prices
 Ask Claude (in the Sun Wei project or Claude Code) to edit build.py, then run:
@@ -20,13 +20,22 @@ build.py writes all the .html files. Editing an .html file by hand also works, b
 ## Images
 assets/img holds every image. Keep the same file name when you replace a photo.
 
-## Going live (Option B: website only, domain and email stay at Turbify)
-1. Upload this whole folder to a static host (for example Cloudflare Pages or Netlify). Check current plans and prices first.
-2. Test the temporary address the host gives you, on a phone and a laptop.
-3. Before touching anything at Turbify, screenshot every DNS record (especially MX and TXT, which run your email).
-4. At Turbify DNS, change only the website records (the root "A" record and the "www" record) to the values the host gives you. Do not change MX or TXT records.
-5. Test the site and send and receive one email at sales@sunweico.com.
-6. Do not cancel the Turbify plan until the new site has run for about 30 days.
+## Where it lives
+- Code: https://github.com/Musicreator26/sunweico-website (branch main)
+- Test address: https://musicreator26.github.io/sunweico-website/
+- Hosting: GitHub Pages, from main, root folder. Every push to main updates the site in about a minute.
+
+## Going live on www.sunweico.com (domain and email stay at Turbify)
+1. At Turbify, screenshot every DNS record first, especially MX and TXT (they run email).
+2. GitHub repo Settings > Pages > Custom domain: enter www.sunweico.com and Save. Do this just before step 3, not earlier: once saved, the test address redirects to sunweico.com.
+3. At Turbify DNS:
+   - www: CNAME to musicreator26.github.io (remove any old A record for www)
+   - root (@): replace the old A record(s) with 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - Do NOT touch MX, TXT or mail records.
+4. Wait (minutes, up to 24 hours). When GitHub Pages shows the DNS check passed, tick Enforce HTTPS.
+5. Test www.sunweico.com and sunweico.com on phone and laptop. Send and receive one email at sales@sunweico.com.
+6. Keep the Turbify plan about 30 days before changing it.
+(GitHub DNS values checked 16 Dec 2026 against docs.github.com.)
 
 ## Facts used on the site (change here if they change)
 - WhatsApp / phone: +673 722 6858. Email: sales@sunweico.com
