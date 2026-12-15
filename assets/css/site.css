@@ -112,3 +112,6 @@ figcaption{font-size:13px;color:var(--text2);margin-top:6px}
   .t-stack td.num{display:flex;justify-content:space-between;text-align:left}
   .t-stack td[data-label]:not([data-label=""])::before{content:attr(data-label);color:var(--text2);font-weight:500}
 }
+.btn .ico{width:20px;height:20px;flex:none}
+a.social{white-space:nowrap}
+a.social .ico{width:1.15em;height:1.15em;vertical-align:-.22em;margin-right:4px}
