@@ -22,15 +22,15 @@ assets/img holds every image. Keep the same file name when you replace a photo.
 
 ## Where it lives
 - Code: https://github.com/Musicreator26/sunweico-website (branch main)
-- Test address: https://musicreator26.github.io/sunweico-website/
+- Live: https://www.sunweico.com (launched 16 Dec 2026). The old github.io test address now forwards here.
 - Hosting: GitHub Pages, from main, root folder. Every push to main updates the site in about a minute.
 
-## Going live on www.sunweico.com (domain and email stay at Turbify)
+## How www.sunweico.com is connected (done 16 Dec 2026; domain and email stay at Turbify)
 1. At Turbify, screenshot every DNS record first, especially MX and TXT (they run email).
 2. GitHub repo Settings > Pages > Custom domain: enter www.sunweico.com and Save. Do this just before step 3, not earlier: once saved, the test address redirects to sunweico.com.
 3. At Turbify DNS:
    - www: CNAME to musicreator26.github.io (remove any old A record for www)
-   - root (@): replace the old A record(s) with 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - root (@): A record 185.199.108.153 (Turbify allows only one root A record, so the other three GitHub IPs 185.199.109/110/111.153 could not be added; one works)
    - Do NOT touch MX, TXT or mail records.
 4. Wait (minutes, up to 24 hours). When GitHub Pages shows the DNS check passed, tick Enforce HTTPS.
 5. Test www.sunweico.com and sunweico.com on phone and laptop. Send and receive one email at sales@sunweico.com.
