@@ -14,8 +14,9 @@ WA_ICON = ('<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16
 
 def page(fname, title, desc, body, extra_head=""):
     cur = fname
+    cur_attr = ' aria-current="page"'
     nav = "\n".join(
-        f'<a href="{h}"{" aria-current=\"page\"" if h == cur else ""}>{t}</a>' for h, t in NAV)
+        f'<a href="{h}"{cur_attr if h == cur else ""}>{t}</a>' for h, t in NAV)
     html = f"""<!doctype html>
 <html lang="en">
 <head>
