@@ -62,12 +62,18 @@ h3{font-size:22px}
 /* trust strip */
 .strip{background:var(--ice);border-bottom:1px solid var(--line)}
 .strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;padding-top:20px;padding-bottom:20px;font-weight:500;font-size:15px}
-/* audience doors */
-.door{border-radius:16px;padding:28px;text-decoration:none;color:var(--navy);display:flex;flex-direction:column;gap:10px;background:#fff}
-.door.sodam{background:#EEF7E8}
-.door .title{font-family:Poppins,sans-serif;font-weight:600;font-size:26px}
-.door .go{font-weight:600;color:var(--green-deep);margin-top:6px}
-.door.sodam .go{color:var(--sodam-grey)}
+/* home: two product picks, equal size */
+.picks{display:grid;gap:24px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+@media (max-width:760px){.picks{grid-template-columns:1fr}}
+.pick{background:#fff;color:var(--navy);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pick.sodam{background:var(--sodam-tint)}
+.pick>img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pick.sodam>img{object-position:center 46%}
+.pick .eyebrow{color:var(--green-deep)}
+.pick-body{padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pick-title{font-size:28px;letter-spacing:-.5px;min-height:44px;display:flex;align-items:center}
+.pick-title img{height:44px;width:auto}
+.pick-body .btn{margin-top:auto;align-self:flex-start}
 /* tables */
 .table-wrap{overflow-x:auto}
 table.t{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;min-width:560px}

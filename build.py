@@ -138,26 +138,17 @@ page("index.html", "Sun Wei | Dry Ice and SodaM, Brunei",
 <section class="section dark">
 <div class="wrap stack" style="gap:24px">
 <p class="eyebrow">Brunei's CO₂ specialist</p>
-<h1 style="max-width:820px;font-size:clamp(40px,7vw,72px)">Fresh dry ice, on your schedule.</h1>
-<p class="lead">Dry ice for business. SodaM soda water for homes and cafés. One local supplier, in business since 2014.</p>
-<div class="grid" style="margin-top:16px">
-<a class="door" href="dry-ice.html"><span class="eyebrow">For business</span><span class="title">Dry ice, made fresh</span><span class="muted">For exporters, processors, airlines, labs, hotels and events.</span><span class="go">Request a quote →</span></a>
-<a class="door sodam" href="sodam.html"><span class="eyebrow" style="color:#3F6F2E">For home and cafés</span><span class="title">SodaM soda water maker</span><span class="muted">Fresh soda water with no electricity needed. Easy gas refills when you run out.</span><span class="go">See the models →</span></a>
+<h1 style="max-width:900px;font-size:clamp(36px,5.6vw,60px)">Dry ice for business. Sparkling water for home.</h1>
+<p class="lead">One local supplier since 2014. Order everything on one WhatsApp.</p>
+<div class="picks">
+<div class="pick"><img src="assets/img/dry-hero.jpg" alt="Fresh dry ice slices in an insulated box"><div class="pick-body"><span class="eyebrow">For business</span><h2 class="pick-title">Sun Wei Dry Ice</h2><p class="muted">Slices and pellets, delivered next day.</p><a class="btn btn-primary" href="dry-ice.html#quote">Get a quote</a></div></div>
+<div class="pick sodam"><img src="assets/img/sodam-hero.jpg" alt="SodaM KT-160 soda water maker on a marble table"><div class="pick-body"><span class="eyebrow" style="color:#3F6F2E">For home and cafés</span><h2 class="pick-title"><img src="assets/img/sodam-logo.png" alt="SodaM"></h2><p class="muted">Sparkling water in seconds. No electricity.</p><a class="btn btn-primary" href="sodam.html#models">See the models</a></div></div>
 </div>
 </div>
 </section>
 <div class="strip"><div class="wrap">
 <p>Trusted by local aviation operators</p><p>Free dry ice delivery in Bandar</p><p>Safety guidance with every order</p><p>Order by WhatsApp</p>
 </div></div>
-<section class="section">
-<div class="wrap stack" style="gap:36px">
-<div class="stack" style="max-width:680px"><h2>Two products. One gas.</h2><p class="lead">Everything we sell is built on CO₂. That is why we know how to store it, move it and handle it safely.</p></div>
-<div class="grid">
-<div class="card"><img class="photo" src="assets/img/dry-hero.jpg" alt="Fresh dry ice slices in an insulated box" loading="lazy"><h3>Dry Ice</h3><p class="muted">Solid CO₂ at minus 78.5°C. Keeps seafood, meat, samples and inflight meals frozen in transit.</p><p class="muted">Slices of 0.5 kg and 3 mm pellets. From 5 kg.</p><a href="dry-ice.html" style="font-weight:600;margin-top:auto">See dry ice →</a></div>
-<div class="card" style="background:var(--sodam-tint);border-color:#DCEBD2"><img class="photo" src="assets/img/sodam-hero.jpg" alt="SodaM KT-160 soda water maker" loading="lazy"><img src="assets/img/sodam-logo.png" alt="SodaM" style="height:36px;width:auto;align-self:flex-start"><p class="muted">Make sparkling water at home or behind the counter. No electricity. No plastic bottles to buy.</p><p class="muted">From BND 175 with a filled CO₂ cylinder.</p><a href="sodam.html" style="font-weight:600;margin-top:auto;color:var(--sodam-grey)">See the models →</a></div>
-</div>
-</div>
-</section>
 <section class="section tint">
 <div class="wrap stack" style="gap:32px">
 <h2>Who we supply</h2>
@@ -181,10 +172,20 @@ page("index.html", "Sun Wei | Dry Ice and SodaM, Brunei",
 <a href="dry-ice.html#safety" style="color:#9BD8A8;font-weight:600">Read the full safety guide</a></div>
 </div>
 </section>
+<section class="section tint">
+<div class="wrap stack" style="gap:32px">
+<h2>Why Sun Wei</h2>
+<div class="grid">
+<div class="pillar stack" style="gap:8px"><h3>Local since 2014</h3><p class="muted">A Brunei company, run from Bandar Seri Begawan.</p></div>
+<div class="pillar stack" style="gap:8px"><h3>Next-day dry ice delivery</h3><p class="muted">To all four districts. Order by 5 pm the day before.</p></div>
+<div class="pillar stack" style="gap:8px"><h3>One WhatsApp for everything</h3><p class="muted">Dry ice, SodaM and gas refills, on one number.</p></div>
+</div>
+</div>
+</section>
 <section class="section green">
 <div class="wrap split">
-<div class="stack"><h2>Need dry ice tomorrow?</h2><p style="color:#E3F2E7;font-size:18px">Message us on WhatsApp and we will confirm your order.</p></div>
-<div class="btns" style="justify-content:flex-end"><a class="btn btn-light" href="{wa('Hello Sun Wei, I would like to order dry ice.')}">WhatsApp +673 722 6858</a><a class="btn btn-outline" href="dry-ice.html#quote">Request a quote</a></div>
+<div class="stack"><h2>Talk to us</h2><p style="color:#E3F2E7;font-size:18px">Dry ice, SodaM or a gas refill. Message us on WhatsApp.</p></div>
+<div class="btns" style="justify-content:flex-end"><a class="btn btn-light" href="{wa('Hello Sun Wei, I would like to order.')}">WhatsApp +673 722 6858</a><a class="btn btn-outline" href="tel:+6737226858">Call +673 722 6858</a><a class="btn btn-outline" href="{IG}" target="_blank" rel="noopener">{IG_ICON}SodaM on Instagram</a></div>
 </div>
 </section>
 """, LD)
